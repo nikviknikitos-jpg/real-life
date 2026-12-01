@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "reallife",
+  "version": "${version}",
+  "name": "Real Life Character",
+  "description": "Deep body constructor, diseases, wounds on skin, cutscenes and prosthetics.",
+  "authors": ["Example"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.reallife.RealLifeMod"],
+    "client": ["com.example.reallife.client.RealLifeClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

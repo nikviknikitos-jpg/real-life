@@ -1,0 +1,14 @@
+{
+  "itemGroup.reallife.reallife_tab": "Реалистичный Персонаж",
+  "item.reallife.bandage": "Бинт",
+  "item.reallife.medkit": "Аптечка",
+  "item.reallife.splint": "Шина",
+  "item.reallife.allergy_pills": "Таблетки от аллергии",
+  "item.reallife.inhaler": "Ингалятор",
+  "item.reallife.glasses": "Очки",
+  "item.reallife.arm_prosthetic": "Протез руки",
+  "item.reallife.leg_prosthetic": "Протез ноги",
+  "item.reallife.hospital_cross": "Крест Больницы",
+  "block.reallife.hospital_cross": "Крест Больницы",
+  "entity.reallife.doctor": "Врач"
+}

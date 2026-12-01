@@ -1,0 +1,14 @@
+{
+  "itemGroup.reallife.reallife_tab": "Real Life",
+  "item.reallife.bandage": "Bandage",
+  "item.reallife.medkit": "Medkit",
+  "item.reallife.splint": "Splint",
+  "item.reallife.allergy_pills": "Allergy Pills",
+  "item.reallife.inhaler": "Inhaler",
+  "item.reallife.glasses": "Glasses",
+  "item.reallife.arm_prosthetic": "Arm Prosthetic",
+  "item.reallife.leg_prosthetic": "Leg Prosthetic",
+  "item.reallife.hospital_cross": "Hospital Cross",
+  "block.reallife.hospital_cross": "Hospital Cross",
+  "entity.reallife.doctor": "Doctor"
+}
